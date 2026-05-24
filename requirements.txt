@@ -1,0 +1,21 @@
+# Strands SDK - Core agent framework
+strands-agents>=1.0.0
+
+# AWS Bedrock - For Amazon Nova Pro models (Challenges 2, 3, 4)
+boto3>=1.26.0
+botocore>=1.29.0
+
+# HTTP requests - For weather API calls (Challenge 2, 4)
+requests>=2.31.0
+
+# OpenAI compatibility - For LM Studio support (Challenge 1)
+openai>=1.0.0
+
+# MCP (Model Context Protocol) - For Challenge 5
+mcp>=0.1.0
+
+# Async support
+aiohttp>=3.8.0
+
+# Utilities
+python-dotenv>=1.0.0
